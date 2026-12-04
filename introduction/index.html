@@ -10,6 +10,9 @@
 </head>
 <body>
 
+  <!-- JavaScript HTML DOM demo: this text gets changed by the script at the bottom -->
+  <p id="demo">Original paragraph.</p>
+
   <div class="chania">
     <header class="chania-header">
       <h1>Chania</h1>
@@ -148,6 +151,11 @@
   <footer>
     <p>Made by Andrew James T. Hernandez | BSCS-SF | 2026</p>
   </footer>
+
+  <!-- JavaScript HTML DOM: find the element with id="demo" and change its text -->
+  <script>
+    document.getElementById("demo").innerHTML = "Paragraph changed.";
+  </script>
 
 </body>
 </html>
